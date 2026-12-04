@@ -1,0 +1,237 @@
+:root {
+    --orange: #ff6b00;
+    --orange-soft: #fff1e6;
+    --text: #111827;
+    --muted: #6b7280;
+}
+
+body {
+    font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+    color: var(--text);
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fffbeb, #fff7ed);
+}
+
+header {
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.06);
+}
+
+.nav-logo i{
+    font-size: 2rem;
+    background: var(--orange);
+    padding: 10px;
+    border-radius: 50%;
+    color: white;
+    margin-right: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+.nav-title h1{
+    font-size: 1.5rem;
+    color: black;
+    margin: 0;
+}
+.nav-title h5{
+    font-size: 0.8rem;
+    color: var(--color-gray-500);
+    margin: 0;
+}
+
+.i-nav{
+    font-size: 1.2rem;
+    color: var(--color-gray-500);
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+.avatar {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.main-wrap {
+    padding-top: 30px;
+    padding-bottom: 48px;
+}
+
+.bigbox {
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.img-container {
+    min-height: 320px;
+}
+
+@media (min-width: 768px) {
+    .img-container { flex: 0 0 auto; width: 40%; min-height: 676px; }
+    .details       { flex: 0 0 auto; width: 60%; }
+}
+
+.rating-badge {
+    top: 22px;
+    left: 22px;
+    background: #fff;
+    padding: 8px 14px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.rating-badge .fa-star { color: #facc15; }
+.rating-badge span { color: var(--muted); font-size: 0.75rem; }
+
+.stats {
+    left: 22px;
+    right: 22px;
+    bottom: 22px;
+    background: #fff;
+    border-radius: 18px;
+    padding: 20px 8px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+}
+
+.stat i { font-size: 1.3rem; margin-bottom: 6px; }
+.stat small { color: var(--muted); font-size: 0.75rem; }
+.stat strong { font-size: 0.93rem; }
+
+.c-orange { color: var(--orange); }
+.c-red { color: #ef4444; }
+.c-blue { color: #3b82f6; }
+
+.details {
+    padding: 24px;
+}
+
+@media (min-width: 768px) {
+    .details { padding: 36px; }
+}
+
+.tag {
+    font-size: 0.65rem;
+    padding: 3px 10px;
+    border-radius: 50px;
+    font-weight: 500;
+}
+
+.tag-easy { background: #dcfce7; color: #15803d; }
+.tag-italian { background: #dbeafe; color: #1d4ed8; }
+
+.recipe-title {
+    font-size: 1.9rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 4px 0 8px;
+}
+
+.recipe-desc {
+    color: var(--muted);
+    font-size: 0.93rem;
+    margin-bottom: 0;
+}
+
+.soft-btn {
+    width: 43px;
+    height: 43px;
+    border: 0;
+    border-radius: 12px;
+    background: var(--orange-soft);
+    color: var(--orange);
+}
+
+.recipe-tabs {
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 11px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+}
+
+.recipe-tabs .nav-link {
+    border: 0;
+    border-bottom: 2px solid transparent;
+    border-radius: 0;
+    margin-bottom: 0;
+    padding: 11px 18px;
+    color: var(--muted);
+    font-weight: 600;
+    font-size: 0.86rem;
+    white-space: nowrap;
+}
+
+.recipe-tabs .nav-link:hover {
+    color: var(--orange);
+}
+
+.recipe-tabs .nav-link.active {
+    color: var(--orange);
+    border-bottom-color: var(--orange);
+    background: transparent;
+}
+
+.panel-box {
+    background: linear-gradient(135deg, #fff7ed, #fffbeb);
+    border-radius: 18px;
+    padding: 15px 22px;
+}
+
+.panel-box li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 6px 0;
+    font-size: 0.83rem;
+    line-height: 22px;
+}
+
+.num {
+    flex: 0 0 22px;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--orange);
+    color: #fff;
+    font-size: 0.65rem;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nutri {
+    background: linear-gradient(135deg, #fff7ed, #fffbeb);
+    border-radius: 16px;
+    padding: 16px 8px;
+}
+
+.nutri strong { display: block; font-size: 1.4rem; color: var(--orange); }
+.nutri small { color: var(--muted); }
+
+.details hr {
+    color: #e5e7eb;
+    opacity: 1;
+    margin-bottom: 22px;
+}
+
+.btn-try {
+    background: linear-gradient(90deg, #ff6b00, #ef4444);
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.85rem;
+    border: 0;
+    padding: 12px 22px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(255, 107, 0, 0.3);
+}
+
+.btn-try:hover {
+    color: #fff;
+    opacity: 0.9;
+}
